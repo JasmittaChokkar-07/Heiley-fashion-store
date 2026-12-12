@@ -1,0 +1,652 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>HEILEY Fashion Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- WEBSITE HEADER -->
+
+<header class="header">
+
+    <div class="brand">
+        <img src="logo.png" alt="Heiley Logo">
+
+        <div>
+            <h1>HEILEY</h1>
+            <p>Fashion that speaks for you.</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#about">About us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- WELCOME SECTION -->
+
+<section class="hero" id="home">
+
+    <p class="tagline">NEW COLLECTION</p>
+
+    <h2>DISCOVER YOUR STYLE</h2>
+
+    <img src="fashion-banner.png"
+         alt="HEILEY fashion editorial"
+         class="banner-image">
+
+    <h1>Elegance in every detail.</h1>
+
+    <p>
+        Explore timeless styles, effortless outfits
+        and everyday essentials designed to make
+        you feel confident and beautiful.
+    </p>
+
+    <a href="#collections" class="shop-button">
+        Explore Collection
+    </a>
+
+    <p>Simple styles. Timeless confidence.</p>
+
+</section>
+
+
+<!-- NEW ARRIVALS / COLLECTIONS -->
+
+<section id="collections">
+
+    <h2>New Arrivals</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="jeans.png" alt="Classic Blue Jeans">
+            <h3>Classic Jeans</h3>
+            <p>Price: ₹1299</p>
+        </div>
+
+        <div class="product">
+            <img src="summer-dress.png" alt="Summer Dress">
+            <h3>Summer Dress</h3>
+            <p>Price: ₹999</p>
+        </div>
+
+        <div class="product">
+            <img src="casual-top.png" alt="Elegant Casual Top">
+            <h3>Casual Top</h3>
+            <p>Price: ₹599</p>
+        </div>
+
+    </div>
+
+</section> <!-- IMPORTANT: closes the Collections section -->
+
+<hr>
+
+
+<!-- ACCESSORIES EDITORIAL SECTION -->
+
+<section class="style-section">
+
+    <div class="style-image">
+        <img src="accessories.png"
+             alt="Elegant fashion accessories">
+    </div>
+
+    <div class="style-content">
+
+        <p class="small-heading">THE FINISHING TOUCHES</p>
+
+        <h2>It's All in the Details</h2>
+
+        <p>
+            Complete your look with timeless accessories
+            that bring elegance to every outfit.
+        </p>
+
+        <a href="#accessories"
+           class="style-button"
+           id="accessoryButton"
+           onclick="toggleSection('accessories', 'accessoryButton', 'Explore Accessories', 'Hide Accessories'); return false;">
+
+            Explore Accessories
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ACCESSORIES COLLECTION -->
+
+<section class="accessory-collection" id="accessories">
+
+    <p class="small-heading">THE LITTLE DETAILS</p>
+
+    <h2>Explore Our Accessories</h2>
+
+    <p class="accessory-intro">
+        Complete your style with our timeless accessories.
+    </p>
+
+    <div class="accessory-products">
+
+        <div class="accessory-card">
+            <img src="handbag.png" alt="Handbag">
+            <h3>Handbag</h3>
+        </div>
+
+        <div class="accessory-card">
+            <img src="watch.png" alt="Watch">
+            <h3>Watch</h3>
+        </div>
+
+        <div class="accessory-card">
+            <img src="bracelet.png" alt="Bracelet">
+            <h3>Bracelet</h3>
+        </div>
+
+        <div class="accessory-card">
+            <img src="sunglasses.png" alt="Sunglasses">
+            <h3>Sunglasses</h3>
+        </div>
+
+        <div class="accessory-card">
+            <img src="thin chain.png" alt="Thin Chain">
+            <h3>Thin Chain</h3>
+        </div>
+
+        <div class="accessory-card">
+            <img src="hairpin.jpg" alt="Hairpin">
+            <h3>Hairpin</h3>
+        </div>
+
+        <div class="accessory-card">
+            <img src="ring set.jpg" alt="Ring Set">
+            <h3>Ring Set</h3>
+        </div>
+
+        <div class="accessory-card">
+            <img src="srunchie.jpg" alt="Scrunchie">
+            <h3>Scrunchie</h3>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EVERYDAY FASHION SECTION -->
+
+<section class="style-section reverse">
+
+    <div class="style-image">
+        <img src="everyday-style.png"
+             alt="Neutral everyday fashion outfit">
+    </div>
+
+    <div class="style-content">
+
+        <p class="small-heading">EVERYDAY COLLECTION</p>
+
+        <h2>The Art of Everyday Style</h2>
+
+        <p>
+            Discover simple pieces that make everyday
+            dressing feel special.
+        </p>
+
+        <a href="#looks"
+           class="style-button"
+           id="lookButton"
+           onclick="toggleSection('looks', 'lookButton', 'Discover the Look', 'Hide the Look'); return false;">
+
+            Discover the Look
+
+        </a>
+
+    </div>
+
+</section>
+
+<hr>
+
+
+<!-- HEILEY LOOKBOOK SECTION -->
+
+<section class="lookbook" id="looks">
+
+    <p class="small-heading">FIND YOUR STYLE</p>
+
+    <h2>Discover Your Look</h2>
+
+    <p class="lookbook-intro">
+        Six ways to express your style.
+        Find the look that feels like you.
+    </p>
+
+    <div class="lookbook-grid">
+
+        <!-- LOOK 1 -->
+
+        <details class="look-card">
+            <summary>
+                <img src="linen edit.jpg" alt="Linen Edit outfit">
+                <h3>Linen Edit</h3>
+                <p>Simple, polished and timeless.</p>
+                <span>Explore This Look +</span>
+            </summary>
+
+            <div class="look-details">
+                <h4>Complete the Look</h4>
+                <p>White Linen Shirt – ₹899</p>
+                <p>Beige Tailored Trousers – ₹1,299</p>
+                <p>Brown Leather Belt – ₹499</p>
+                <p>Classic Handbag – ₹1,299</p>
+                <h4>Total: ₹3,996</h4>
+            </div>
+        </details>
+
+
+        <!-- LOOK 2 -->
+
+        <details class="look-card">
+            <summary>
+                <img src="rose romance.jpg" alt="Rose Romance outfit">
+                <h3>Rose Romance</h3>
+                <p>Soft, graceful and feminine.</p>
+                <span>Explore This Look +</span>
+            </summary>
+
+            <div class="look-details">
+                <h4>Complete the Look</h4>
+                <p>Dusty Rose Midi Dress -₹1,499</p>
+                <p>Beige Ballet Flats -₹999</p>
+                <p>Pearl Earrings  ₹499</p>
+                <p>Mini Cream Handbag - ₹1,199</p>
+                <h4>Total: ₹4,196</h4>
+            </div>
+        </details>
+
+
+        <!-- LOOK 3 -->
+
+        <details class="look-card">
+            <summary>
+                <img src="serenity.jpg" alt="Serenity outfit">
+                <h3>Serenity</h3>
+                <p>Fresh, relaxed and effortlessly chic.</p>
+                <span>Explore This Look +</span>
+            </summary>
+
+            <div class="look-details">
+                <h4>Complete the Look</h4>
+                <p>Ivory Summer Dress – ₹1,499</p>
+                <p>Tan Sandals – ₹899</p>
+                <p>Woven Handbag – ₹999</p>
+                <p>Delicate Gold Necklace – ₹499</p>
+                <h4>Total: ₹3,896</h4>
+            </div>
+        </details>
+
+
+        <!-- LOOK 4 -->
+
+        <details class="look-card">
+            <summary>
+                <img src="soft feminine.jpg" alt="Soft Feminine outfit">
+                <h3>Soft Feminine</h3>
+                <p>Delicate details and romantic charm.</p>
+                <span>Explore This Look +</span>
+            </summary>
+
+            <div class="look-details">
+                <h4>Complete the Look</h4>
+                <p>Blush Pink Blouse – ₹799</p>
+                <p>Cream Wide-Leg Trousers – ₹1,199</p>
+                <p>Pearl Bracelet – ₹499</p>
+                <p>Beige Ballet Flats – ₹999</p>
+                <h4>Total: ₹3,496</h4>
+            </div>
+        </details>
+
+
+        <!-- LOOK 5 -->
+
+        <details class="look-card">
+            <summary>
+                <img src="city chic.jpg" alt="City Chic outfit">
+                <h3>City Chic</h3>
+                <p>Modern, confident and sophisticated.</p>
+                <span>Explore This Look +</span>
+            </summary>
+
+            <div class="look-details">
+                <h4>Complete the Look</h4>
+                <p>Black Fitted Top – ₹699</p>
+                <p>Beige Tailored Trousers – ₹1,299</p>
+                <p>Black Shoulder Bag – ₹1,499</p>
+                <p>Oval Sunglasses – ₹699</p>
+                <h4>Total: ₹4,196</h4>
+            </div>
+        </details>
+
+
+        <!-- LOOK 6 -->
+
+        <details class="look-card">
+            <summary>
+                <img src="cardigan.jpg" alt="Cardigan outfit">
+                <h3>Cardigan</h3>
+                <p>Comfortable, cozy and effortlessly stylish.</p>
+                <span>Explore This Look +</span>
+            </summary>
+
+            <div class="look-details">
+                <h4>Complete the Look</h4>
+                <p>Beige Cardigan – ₹999</p>
+                <p>White Basic Top – ₹499</p>
+                <p>Light Blue Jeans – ₹1,299</p>
+                <p>White Sneakers – ₹1,199</p>
+                <h4>Total: ₹3,996</h4>
+            </div>
+        </details>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ABOUT HEILEY SECTION -->
+
+<section class="about" id="about">
+
+    <p class="about-heading">GET TO KNOW US</p>
+
+    <h2>More Than Just Fashion</h2>
+
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="boutique.png"
+                 alt="Elegant fashion boutique">
+        </div>
+
+        <div class="about-content">
+
+            <h3>Our Story</h3>
+
+            <p>
+                HEILEY was created with a simple idea:
+                to make everyday fashion feel beautiful,
+                comfortable and effortless. We bring
+                together simple styles and modern trends
+                for everyday elegance.
+            </p>
+
+            <h3>Our Philosophy</h3>
+
+            <p>
+                We believe that true style is not about
+                following every trend. It is about
+                expressing yourself with confidence.
+                We love timeless designs, soft colours
+                and effortless elegance.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<hr>
+
+
+<!-- CONTACT US SECTION -->
+
+<section class="contact-layout" id="contact">
+
+    <h2 class="contact-title">Contact Us</h2>
+
+    <div class="contact-container">
+
+        <!-- LEFT SIDE: FEEDBACK FORM -->
+
+        <div class="feedback-section">
+
+            <p class="contact-heading">YOUR OPINION MATTERS</p>
+
+            <h2>Share Your Experience</h2>
+
+            <p>
+                We would love to know what you think about HEILEY.
+            </p>
+
+            <form id="feedbackForm">
+
+                <label for="customerName">Your Name</label>
+
+                <input type="text"
+                       id="customerName"
+                       placeholder="Enter your name"
+                       required>
+
+
+                <label for="customerEmail">Email Address</label>
+
+                <input type="email"
+                       id="customerEmail"
+                       placeholder="Enter your email"
+                       required>
+
+
+                <label for="customerAddress">Your Address</label>
+
+                <textarea id="customerAddress"
+                          placeholder="Enter your full address"
+                          rows="3"
+                          required></textarea>
+
+
+                <label for="feedbackCategory">
+                    What is your feedback about?
+                </label>
+
+                <select id="feedbackCategory" required>
+                    <option value="">Choose a category</option>
+                    <option>Product Quality</option>
+                    <option>Website Experience</option>
+                    <option>Customer Service</option>
+                    <option>Suggestions</option>
+                </select>
+
+
+                <label for="customerFeedback">Your Feedback</label>
+
+                <textarea id="customerFeedback"
+                          placeholder="Write your feedback here..."
+                          rows="5"
+                          required></textarea>
+
+
+                <div class="form-buttons">
+
+                    <button type="submit">
+                        Submit Feedback
+                    </button>
+
+                    <button type="reset">
+                        Reset
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+
+        <!-- RIGHT SIDE: HEILEY CONTACT DETAILS -->
+
+        <div class="contact-details">
+
+            <p class="contact-heading">WE ARE HERE FOR YOU</p>
+
+            <h2>Get in Touch</h2>
+
+            <p>
+                Have a question or need assistance?
+                Feel free to contact us.
+            </p>
+
+
+            <div class="contact-item">
+                <h3>Email</h3>
+                <p>Heiley@gmail.com</p>
+            </div>
+
+
+            <div class="contact-item">
+                <h3>Phone</h3>
+                <p>8070442552</p>
+            </div>
+
+
+            <div class="contact-item">
+                <h3>Our Address</h3>
+                <p>
+                    24th of Caroline Street,
+                    Mississippi.
+                </p>
+            </div>
+
+
+            <p class="contact-note">
+                Thank you for choosing HEILEY.
+                We appreciate your support.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER SECTION -->
+
+<footer class="footer">
+
+    <h2>HEILEY</h2>
+
+    <p>Fashion that speaks for you.</p>
+
+    <hr>
+
+    <div class="footer-links">
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#collections">Collections</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </div>
+
+    <p class="footer-text">
+        Discover your style. Express yourself.
+    </p>
+
+    <p class="copyright">
+        © 2026 HEILEY. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- WHATSAPP FEEDBACK FUNCTION -->
+
+<script>
+
+const feedbackForm = document.getElementById("feedbackForm");
+
+const whatsappNumber = "918072861681";
+
+feedbackForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("customerName").value;
+    const email = document.getElementById("customerEmail").value;
+    const address = document.getElementById("customerAddress").value;
+    const category = document.getElementById("feedbackCategory").value;
+    const feedback = document.getElementById("customerFeedback").value;
+
+    const message =
+        "HEILEY CUSTOMER FEEDBACK\n\n" +
+        "Name: " + name + "\n" +
+        "Email: " + email + "\n" +
+        "Address: " + address + "\n" +
+        "Category: " + category + "\n" +
+        "Feedback: " + feedback;
+
+    const whatsappLink =
+        "https://wa.me/" + whatsappNumber +
+        "?text=" + encodeURIComponent(message);
+
+    window.open(whatsappLink, "_blank");
+
+});
+
+</script>
+
+
+<!-- SHOW AND HIDE ACCESSORIES AND LOOKBOOK -->
+
+<script>
+
+function toggleSection(sectionId, buttonId, showText, hideText) {
+
+    const section = document.getElementById(sectionId);
+    const button = document.getElementById(buttonId);
+
+    if (section.style.display === "block") {
+
+        section.style.display = "none";
+        button.textContent = showText;
+
+    }
+
+    else {
+
+        section.style.display = "block";
+        button.textContent = hideText;
+
+        section.scrollIntoView({
+            behavior: "smooth"
+        });
+
+    }
+
+}
+
+</script>
+
+
+</body>
+</html>
